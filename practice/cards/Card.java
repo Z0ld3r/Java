@@ -26,7 +26,7 @@ public abstract class Card implements CardInfo, Cloneable, Comparable<Card> {
 
     protected abstract Card clone();
 
-    public boolean Equals(Object obj) {
+    public boolean equals(Object obj) {
         if (this == obj)
             return true;
         if (!(obj instanceof Card other))
